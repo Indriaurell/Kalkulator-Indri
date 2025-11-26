@@ -1,1 +1,1 @@
-# Kalkulator-Indri
+# Indri
